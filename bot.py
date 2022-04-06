@@ -131,9 +131,6 @@ async def latency(ctx):
 		title="Latency"
 	hehe = discord.Embed(title=title,description=f"Latency : {str(round(client.latency * 1000))}ms", color=color)
 	await ctx.send(embed=hehe)
-	
-@client.command(aliases=["stop"]) # You can add more aliases here
-async def send(None):
 
 @client.command(aliases=["helpme","how"])
 async def help(ctx, command_name:str=None):
